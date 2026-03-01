@@ -11,7 +11,7 @@
  * 5. Enable Firestore & Authentication (Google Sign-In)
  */
 
-import { initializeApp, getApps } from "@react-native-firebase/app";
+import { getApps, initializeApp } from "@react-native-firebase/app";
 import auth from "@react-native-firebase/auth";
 import firestore from "@react-native-firebase/firestore";
 
@@ -25,7 +25,6 @@ const firebaseConfig = {
 	appId: "1:789078176689:web:188079ecac071672c70390",
 };
 
-// Initialize Firebase (only once)
 if (getApps().length === 0) {
 	initializeApp(firebaseConfig);
 }
