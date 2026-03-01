@@ -22,7 +22,9 @@
         "READ_SMS",
         "RECORD_AUDIO",
         "CAMERA",
-        "VIBRATE"
+        "VIBRATE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "plugins": [
@@ -40,9 +42,11 @@
     ],
     "scheme": "finlife",
     "extra": {
+      "router": {},
       "eas": {
-        "projectId": "YOUR_EAS_PROJECT_ID"
+        "projectId": "3801c8dd-d9aa-442a-8dc8-17887c637ce1"
       }
-    }
+    },
+    "owner": "skay123"
   }
 }

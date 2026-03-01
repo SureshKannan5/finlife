@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "expo-router/entry",
   "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
+    "start": "expo start --platform android",
+    "android": "expo start --dev-client --platform android",
     "ios": "expo start --ios",
     "build:android": "eas build --platform android"
   },
@@ -16,10 +16,10 @@
     "@react-native-voice/voice": "^3.2.4",
     "date-fns": "^4.1.0",
     "expo": "~55.0.4",
-    "expo-dev-client": "~5.1.8",
     "expo-blur": "~55.0.8",
     "expo-camera": "~55.0.9",
     "expo-constants": "~55.0.7",
+    "expo-dev-client": "~55.0.10",
     "expo-file-system": "~55.0.10",
     "expo-font": "~55.0.4",
     "expo-haptics": "~55.0.8",
@@ -47,6 +47,7 @@
   "devDependencies": {
     "@babel/core": "^7.29.0",
     "@types/react": "~19.2.14",
+    "babel-plugin-module-resolver": "^5.0.2",
     "typescript": "^5.9.3"
   },
   "expo": {
